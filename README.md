@@ -1,7 +1,7 @@
 # app-dev
 Repository for Application Development Project
 
-# My Favorite Movie: Kung Fu Panda 4 🐼🥋
+# My Favorite Movie: Kung Fu Panda 4
 
 **Genre:** Animation, Action, Comedy, Adventure  
 
